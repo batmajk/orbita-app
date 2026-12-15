@@ -9,7 +9,7 @@ What would make me open a learning app again tomorrow? Sometimes I want to explo
 
 ## Orbita in motion
 
-<!-- ORBITA_FILM -->
+https://github.com/user-attachments/assets/da06f73c-a788-40eb-9593-dd0debcf2eff
 
 **[Download MP4](https://github.com/batmajk/orbita-app/raw/refs/heads/showcase/media/orbita.mp4)** (20 seconds, 1080p, 60 fps) &nbsp; · &nbsp; [Film description](#film-description) &nbsp; · &nbsp; [Credits](CREDITS.md)
 
