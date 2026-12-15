@@ -1,10 +1,17 @@
-![Orbita. Learn AI, island by island. The app opens on a map of ten islands.](media/orbita.jpg)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="media/orbita-motion.webp">
+  <img src="media/orbita.jpg" alt="Orbita. Learn AI, island by island. Bit, a purple cat in mint sneakers, stands on a stack of colorful steps beside a floating green comma.">
+</picture>
 
 # Orbita
 
 What would make me open a learning app again tomorrow? Sometimes I want to explore an unfamiliar topic. Most days I have five minutes and want to pick up where I left off. I designed Orbita around those two moments.
 
-**[Watch the 20-second film](media/orbita.mp4)** &nbsp; · &nbsp; [Read the film description](#film-description) &nbsp; · &nbsp; [Credits](CREDITS.md)
+## Orbita in motion
+
+https://github.com/user-attachments/assets/da06f73c-a788-40eb-9593-dd0debcf2eff
+
+**[Download MP4](https://github.com/batmajk/orbita-app/raw/refs/heads/showcase/media/orbita.mp4)** (20 seconds, 1080p, 60 fps) &nbsp; · &nbsp; [Film description](#film-description) &nbsp; · &nbsp; [Credits](CREDITS.md)
 
 ## A world you can browse
 
@@ -18,7 +25,7 @@ The map gives you a sense of the whole curriculum. It also adds a decision every
 
 **Practice** lets you revisit a topic through a quiz or flashcards. The **Library** is where you can look up a term mid-task without starting a lesson.
 
-![Today suggests a five-minute lesson. Practice shows topic quizzes in dark mode. The Library has search and filters for finding a specific resource.](media/daily.jpg)
+![Today suggests a five-minute lesson. Practice shows topic quizzes. The Library has search and filters for finding a specific resource.](media/daily.jpg)
 
 ## What happens after a mistake?
 
@@ -38,4 +45,4 @@ This repository is a design portfolio. The app, its source code and the course l
 
 ### Film description
 
-The world map opens into a list of topics. The camera moves to Starting Valley, then the Today dashboard shows a five-minute lesson. A learner misses a question about cats, reads the explanation and corrects their answer. The film ends with Bit celebrating the completed lesson. The soundtrack contains music and sound effects only.
+Bit jumps off a purple step and winks. The world map opens into a list of topics. The camera moves to Starting Valley, then the Today dashboard shows a five-minute lesson. A learner misses a question about cats, reads the explanation and corrects their answer. The film ends with Bit celebrating the completed lesson. The soundtrack contains music and sound effects only.
